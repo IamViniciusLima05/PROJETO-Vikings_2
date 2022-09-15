@@ -1,0 +1,95 @@
+@charset "utf-8";
+
+*{
+    font-family: fantasy;
+}
+
+body{
+    background-color: darkslategray;
+}
+
+.geral{
+    width:98%; /*largura*/
+    background-color: darkgrey;
+    margin:0 auto; /*centraliza*/
+}
+
+.topo1{
+    width:100%;
+    height:80px;
+    line-height: 80px;
+}
+.titulo{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    width:30%;
+    float:left;
+    height: 100%;
+    text-align: center;
+}
+.menu{
+    width:70%;
+    float:center;
+}
+.menu ul{
+    list-style-type: none;
+}
+
+.menu ul li{
+    display: inline;
+}
+.menu ul li a{
+    padding: 30px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu ul li a:hover{
+    border-top: 1px solid black;
+    color: white;
+}
+
+.topo2{
+    width:100%;
+    height: 400px;
+    background-position: center;
+    background-image: url(../img/ha.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    margin-bottom: 30px;
+}
+.caixas{
+    width:99.8%;
+    border:1.5px solid black;
+    height:650px;
+    padding: 0.5px;
+}
+.caixinhas{
+    width:21.8%;
+    background-color: none;
+    height:350px;
+    padding: 1.0%;
+    margin: 0.6%;
+    float:left;
+}
+.rodape{
+    width:99.9%;
+    border:1.5px solid black;
+    float:none;
+    background-color: darkolivegreen;
+    clear:both;
+    height:60px;
+    line-height: 60px;
+    text-align: center;
+}
+.rodape cite{
+    text-decoration: darkgoldenrod;
+}
+.caixinhas p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-shadow: cadetblue;
+}
+.caixinhas h3{
+    text-align: center;
+}
